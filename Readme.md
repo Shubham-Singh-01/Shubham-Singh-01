@@ -45,7 +45,7 @@
     <img src="https://img.shields.io/badge/Resume‎ ‎ -000000?style=for-the-badge&logo=readme&logoColor=white&labelColor=000000&color=000000" alt="Resume Button" style="height: 38px;" />
   </a>
   &nbsp;
-  <a href="https://github.com/shubham-singh-01/projects" target="_blank">
+  <a href="https://github.com/Shubham-Singh-01?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Projects-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=000000" alt="Projects Button" style="height: 38px;" />
   </a>
 </p>

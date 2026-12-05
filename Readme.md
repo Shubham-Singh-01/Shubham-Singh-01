@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://twitter.com/shubham_singh_l" target="_blank">
+  <a href="https://twitter.com/@Shubham_xoxo" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white&color=black" />
   </a>&nbsp;
   <a href="https://linkedin.com/in/singh200410" target="_blank">
@@ -32,12 +32,11 @@
 
 ### Hey there, I’m Shubham Singh 👋  
 
-- 🦄 Crafting something cool like [**Cloud_Deck**](https://cloud-deck-4mrz.onrender.com/)
- 
-- 📖 Currently binge-learning **Everything** (yes, even regex 🌀)  
-- 🧠 Talk to me about **React, Node.js, Java, Python** — or how to fix your build at 3am  
+- 🦄 Crafting something cool, one byte at a time. 
+- 📖 Currently binge-learning **Data Structures and Algorithms** :P
+- 🧠 Talk to me about **React, Node.js, Java, Python** — or don't... your choice pal ✌️
 - 📬 Say hello: **singh200410@gmail.com**  
-- ⚡ Superpower: Turning coffee into code (and bugs into features) ☕  
+- ⚡ Superpower: I don't have any 😭, wish I could fly away from this planet 🥲  
 
 <br clear="right" />
 
@@ -60,28 +59,28 @@
   <details open>
     <summary><b>Frontend & Design</b></summary>
     <br/>
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,html,css,figma" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,html,css" />
   </details>
 
   <details open>
     <summary><b>Backend & Database</b></summary>
     <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,cs,py,mongodb,mysql,postgres" />
+    <img src="https://skillicons.dev/icons?i=nodejs,cs,py,mongodb,mysql,postgres,java,spring" />
   </details>
 
   <details open>
     <summary><b>DevOps & Tools</b></summary>
     <br/>
-    <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,vscode,unity,arduino" />
+    <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,vscode" />
   </details>
 </div>
 
 <br/>
 
-<div align="left">
+<!-- <div align="left">
   <img width="420" height="180px" src="https://github-readme-stats.vercel.app/api?username=shubham-singh-01&show_icons=true&count_private=true&hide_border=true&title_color=6366F1&icon_color=6366F1&text_color=c9d1d9&bg_color=0d1117&border_radius=15" alt="Shubham Singh github stats" />
   <img width="390" height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubham-singh-01&layout=compact&hide_border=true&title_color=6366F1&text_color=c9d1d9&bg_color=0d1117&border_radius=15" />
-</div>
+</div> 
 
 ## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="24"> Featured Projects
 
@@ -94,8 +93,12 @@
       <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shubham-Singh-01&repo=Cloud_Deck&bg_color=0d1117&border_color=30363d&title_color=6366F1&text_color=8b949e&icon_color=6366F1&border_radius=15" width="420" />
     </a>
   </div>
-</div>
+</div> 
 
+## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="24"> GitHub Trophies
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shubham-singh-01&theme=algolia&no-frame=true&no-bg=true&row=1" />
+</div> -->
 
 
 ## <img src="https://github.githubassets.com/images/mona-loading-default.gif" width="24"> GitHub Stats
@@ -105,10 +108,6 @@
   <img alt="3D Contribution Graph" src="https://raw.githubusercontent.com/Shubham-Singh-01/Shubham-Singh-01/gh-3d/profile-3d-contrib/profile-green-animate.svg" />
 </picture>
 
-## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="24"> GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shubham-singh-01&theme=algolia&no-frame=true&no-bg=true&row=1" />
-</div>
 
 <h1></h1>
 
@@ -119,7 +118,7 @@
 
 
 <h2 align="center">
-  🎬 That's all folks!, See you around 👋
+  🎬 That's all, See you around 😄👋
 </h2>
 
 
